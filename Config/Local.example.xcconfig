@@ -1,0 +1,15 @@
+// Copy this file to Config/Local.xcconfig and fill in your own values. Git ignores the copy.
+
+// Must be unique to you, for example com.yourname.opentraining
+APP_BUNDLE_ID = com.example.opentraining
+
+// OAuth client of type iOS from your own Google project. An identifier, not a secret.
+// Never put a client secret or an API key here.
+GOOGLE_CLIENT_ID =
+
+// Optional: a chat link the app offers in its settings. Write // as /$()/ because // starts a comment here.
+// COACH_LINK = https:/$()/chatgpt.com/c/your-chat
+COACH_LINK =
+
+// Optional: your Apple team ID. The install script finds it in Xcode by itself.
+DEVELOPMENT_TEAM =

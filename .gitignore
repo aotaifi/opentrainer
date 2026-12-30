@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+build/
+.renew/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.sqlite*
+Config/Local.xcconfig
+*.mobileprovision
+*.p12
+.env*

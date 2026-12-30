@@ -1,0 +1,8 @@
+// Defaults for everyone. Your own values go into Config/Local.xcconfig, which git ignores.
+// Copy Config/Local.example.xcconfig to get started.
+APP_BUNDLE_ID = org.opentraining.app
+GOOGLE_CLIENT_ID =
+COACH_LINK =
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
